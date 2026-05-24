@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.prisma.io)",
+      "Bash(npm install:*)",
+      "Bash(PRISMA_API_KEY=\"eyJraWQiOiJUa0hEN1ltOUNaQ2xESHYwazEyTEFhWjk4NTdGOE16dWxYTXJBMFpqbWVrIiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJ3b3Jrc3BhY2U6Y205c2d5OTZxMDAxN2o1dzJjOXpkaDRoNSIsImp0aSI6Im90aWwwMGhyMTBrZGRra2ozZ2tjZHY0eSIsImlhdCI6MTc3OTYwNDg1ODQ1MX0.lvkT6D-_wAwWdIf9Ra0DKcSS9bTFppLhRe9P-qucjhpX8xUU9zrX_AgAEaW62vyVSHjvLf3x1z1XbCMbvBo3uxnHMSNbMIlG0p-ca6I4xU7qlds13wLCfejaXBtye4Ap-RewiAA_7wE33kVvN9n7__K_NhcykhNOY8rCmp722lKboSxJuOmX2gz5zx7EzJ5tCFscqz1B4ZKEnRMU4w4V-2BAj5YsaCoz_8J-pUs6YXj6EY_pM2tGysDoGZzBzh-rDKpvmEyhECkHFX5jiIKYQUqupgfO2pXHDQoFzmezv78o09Zwf8RDqBjbvlFrvDbceFlgEk4oKUu4kzZWwIZ-vg\" npx --yes --package=prisma@latest -- prisma postgres link --database \"db_cmpjes7120opdyaf96eic7y68\")",
+      "Bash(ls -la .env*)",
+      "Bash(npx prisma:*)",
+      "WebFetch(domain:pris.ly)",
+      "Bash(PRISMA_API_KEY=\"eyJraWQiOiJUa0hEN1ltOUNaQ2xESHYwazEyTEFhWjk4NTdGOE16dWxYTXJBMFpqbWVrIiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJ3b3Jrc3BhY2U6Y205c2d5OTZxMDAxN2o1dzJjOXpkaDRoNSIsImp0aSI6Im90aWwwMGhyMTBrZGRra2ozZ2tjZHY0eSIsImlhdCI6MTc3OTYwNDg1ODQ1MX0.lvkT6D-_wAwWdIf9Ra0DKcSS9bTFppLhRe9P-qucjhpX8xUU9zrX_AgAEaW62vyVSHjvLf3x1z1XbCMbvBo3uxnHMSNbMIlG0p-ca6I4xU7qlds13wLCfejaXBtye4Ap-RewiAA_7wE33kVvN9n7__K_NhcykhNOY8rCmp722lKboSxJuOmX2gz5zx7EzJ5tCFscqz1B4ZKEnRMU4w4V-2BAj5YsaCoz_8J-pUs6YXj6EY_pM2tGysDoGZzBzh-rDKpvmEyhECkHFX5jiIKYQUqupgfO2pXHDQoFzmezv78o09Zwf8RDqBjbvlFrvDbceFlgEk4oKUu4kzZWwIZ-vg\" npx --yes --package=prisma@latest -- prisma postgres link --database \"db_cmpjes7120opdyaf96eic7y68\" --output env)",
+      "Bash(PRISMA_API_KEY=\"eyJraWQiOiJUa0hEN1ltOUNaQ2xESHYwazEyTEFhWjk4NTdGOE16dWxYTXJBMFpqbWVrIiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJ3b3Jrc3BhY2U6Y205c2d5OTZxMDAxN2o1dzJjOXpkaDRoNSIsImp0aSI6Im90aWwwMGhyMTBrZGRra2ozZ2tjZHY0eSIsImlhdCI6MTc3OTYwNDg1ODQ1MX0.lvkT6D-_wAwWdIf9Ra0DKcSS9bTFppLhRe9P-qucjhpX8xUU9zrX_AgAEaW62vyVSHjvLf3x1z1XbCMbvBo3uxnHMSNbMIlG0p-ca6I4xU7qlds13wLCfejaXBtye4Ap-RewiAA_7wE33kVvN9n7__K_NhcykhNOY8rCmp722lKboSxJuOmX2gz5zx7EzJ5tCFscqz1B4ZKEnRMU4w4V-2BAj5YsaCoz_8J-pUs6YXj6EY_pM2tGysDoGZzBzh-rDKpvmEyhECkHFX5jiIKYQUqupgfO2pXHDQoFzmezv78o09Zwf8RDqBjbvlFrvDbceFlgEk4oKUu4kzZWwIZ-vg\" npx --yes --package=prisma@latest -- prisma postgres link --database \"db_cmpjes7120opdyaf96eic7y68\" --force)",
+      "Bash(npm run:*)",
+      "Bash(npx tsx:*)",
+      "Bash(npx tsc:*)",
+      "Bash(cat 'E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/products/new/page.tsx' echo --- cat 'E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/products/[id]/edit/page.tsx' echo --- cat 'E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/sales/new/page.tsx' echo --- cat 'E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/reports/daily/page.tsx' echo --- cat 'E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/history/page.tsx' echo --- cat 'E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/settings/page.tsx' echo --- cat 'E:/Code V2/shohaib-enterprise/src/lib/stock.ts' echo --- cat 'E:/Code V2/shohaib-enterprise/src/lib/utils/currency.ts' echo --- cat 'E:/Code V2/shohaib-enterprise/src/lib/utils/date.ts' echo --- cat 'E:/Code V2/shohaib-enterprise/src/lib/utils/sku.ts' echo --- cat 'E:/Code V2/shohaib-enterprise/src/app/api/products/route.ts' echo --- cat 'E:/Code V2/shohaib-enterprise/src/app/api/sales/route.ts' echo --- cat 'E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/sales/[id]/invoice/page.tsx' echo --- cat 'E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/layout.tsx' echo --- cat 'E:/Code V2/shohaib-enterprise/src/components/DashboardNav.tsx' echo --- cat 'E:/Code V2/shohaib-enterprise/messages/en.json')",
+      "Bash(xargs cat:*)",
+      "Bash(cat \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/reports/weekly/page.tsx\")",
+      "Bash(cat \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/reports/monthly/page.tsx\")",
+      "Bash(cat \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/products/new/page.tsx\")",
+      "Bash(cat \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/products/[id]/edit/page.tsx\")",
+      "Bash(node -e \"const z = require\\(''''zod''''\\); console.log\\(z.ZodCoerce ? ''''v3'''' : ''''v4''''\\)\")",
+      "Bash(cat \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/reports/daily/page.tsx\")",
+      "Bash(cat \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/history/page.tsx\")",
+      "Bash(cat \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/layout.tsx\")",
+      "Bash(ls \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/reports/\" echo \"---\" cat \"E:/Code V2/shohaib-enterprise/src/app/globals.css\")",
+      "Bash(node:*)",
+      "Bash(cat \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(dashboard\\)/products/page.tsx\")",
+      "Bash(cat \"E:/Code V2/shohaib-enterprise/src/app/[locale]/\\(auth\\)/login/page.tsx\")",
+      "Bash(NODE_OPTIONS=\"--max-old-space-size=4096\" npm run build)",
+      "Bash(NODE_OPTIONS=\"--max-old-space-size=4096\" npm run build -- --experimental-build-mode=compile)",
+      "Bash(node -e \"require\\(''dotenv''\\).config\\(\\); const u = process.env.DATABASE_URL || ''''; console.log\\(''Protocol:'', u.split\\(''://''\\)[0] || ''not set''\\);\")",
+      "Bash(grep -v \"Warning\\\\|SECURITY\\\\|SSL\\\\|sslmode\\\\|libpq\\\\|pg-connection\\\\|major version\\\\|prepare\\\\|See https\\\\|Use \\\\`node\")"
+    ]
+  }
+}
