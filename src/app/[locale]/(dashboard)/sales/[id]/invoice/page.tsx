@@ -89,19 +89,19 @@ function InvoiceDocument({
       style={{ fontFamily: "'Segoe UI', Arial, sans-serif" }}
     >
       {/* ── Header band ── */}
-      <div className="bg-gray-900 text-white px-8 py-7 print:px-6 print:py-5">
+      <div className=" text-gray-900 px-8 py-7 print:px-6 print:py-5">
         <div className="flex items-start justify-between gap-4">
           <div>
             <h1 className="text-2xl font-black tracking-tight print:text-xl">{shopName}</h1>
             {settings?.address && (
-              <p className="text-gray-400 text-xs mt-1 max-w-xs leading-relaxed">{settings.address}</p>
+              <p className="text-gray-800 text-xs mt-1 max-w-xs leading-relaxed">{settings.address}</p>
             )}
             <div className="flex flex-wrap gap-x-4 gap-y-0.5 mt-2">
               {settings?.phone && (
-                <p className="text-gray-300 text-xs">{settings.phone}</p>
+                <p className="text-gray-700 text-xs">{settings.phone}</p>
               )}
               {settings?.email && (
-                <p className="text-gray-300 text-xs">{settings.email}</p>
+                <p className="text-gray-700 text-xs">{settings.email}</p>
               )}
             </div>
           </div>
@@ -207,17 +207,17 @@ function InvoiceDocument({
 
       {/* ── Signature + footer ── */}
       <div className="px-8 print:px-6 py-8 print:py-6 bg-gray-50 print:bg-transparent border-t border-gray-100">
-        <div className="flex items-end justify-between">
+        <div className="flex items-end justify-end">
           <div>
             <p className="text-xs text-gray-400 mb-6">Authorised by</p>
             <div className="border-b border-gray-400 w-40" />
             <p className="text-xs text-gray-400 mt-1">Signature</p>
           </div>
-          <div>
+          {/* <div>
             <p className="text-xs text-gray-400 mb-6">Received by</p>
             <div className="border-b border-gray-400 w-40" />
             <p className="text-xs text-gray-400 mt-1">{t("signatureLabel")}</p>
-          </div>
+          </div> */}
         </div>
 
         <div className="mt-8 text-center">
